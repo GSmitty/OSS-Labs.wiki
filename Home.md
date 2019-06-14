@@ -1,0 +1,3 @@
+### Project Info:
+For my project, I would like to work on machine learning or general software projects, maybe in music production. TensorFlow and Concept to Clinic are two machine learning based frameworks in interesting areas for me. I don't have very much experience in machine learning, but I think I want to make my project involving it. Because of this, it will obviously have to be rather simple, as I will be learning the basics alongside the project. I will likely use java. For now, I have no direct end goal for the project, but I know that I would like to use the project to learn the basics of machine learning.
+
